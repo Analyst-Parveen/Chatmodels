@@ -1,0 +1,25 @@
+youtube-transcript-api==0.6.1
+pypdf
+
+# hugging face API & Embeddings
+langchain-huggingface
+huggingface-hub
+sentence-transformers
+# Rag framework
+langchain
+langchain-community
+langchain-core
+langchain-experimental
+
+# Vector Store
+chromadb
+faiss-cpu
+# utilities
+python-dotenv
+pandas
+numpy
+# Search Tool (DuckDuckGo)
+duckduckgo-search
+ddgs
+# pydantic -
+pydantic
